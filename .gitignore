@@ -1,0 +1,21 @@
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+# Framework environment and generated artifacts
+.env
+.env.example
+.features-gen/
+reports/
+screenshots/
+
+# Local npm cache used while diagnosing installation access
+.npm-cache/
+
+debug.log
+package-lock.json
