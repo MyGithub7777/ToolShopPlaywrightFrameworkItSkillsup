@@ -1,0 +1,509 @@
+{
+  "Scenarios": [
+    [],
+    [
+      "Scenarios - User Login"
+    ],
+    [
+      "Status",
+      "Draft - awaiting review"
+    ],
+    [
+      "Scope",
+      "Approved US_003 / REQ_002 revision 02. Approval: user message \"Approved procceed\" after delivery of revision 02. All 12 atomic requirements and 11 ACs included; registration/recovery destinations only. Credentials use ignored .env variables; existing account configuration preserved. Execution data verification pending."
+    ],
+    [],
+    [
+      "Scenario ID",
+      "Title",
+      "Category",
+      "Requirement IDs",
+      "Criterion IDs",
+      "Source references",
+      "Actor",
+      "Preconditions",
+      "Action",
+      "Expected result",
+      "Data IDs",
+      "Status",
+      "Related gap IDs"
+    ],
+    [
+      "SCN-001",
+      "Open login from Sign in",
+      "positive",
+      "REQ-002",
+      "Not supplied",
+      "SRC-002 P04",
+      "Registered customer",
+      "Application home page; unauthenticated customer",
+      "Click Sign in",
+      "Login page reached with Email Address, Password and Login controls.",
+      "DATA-001",
+      "Designed",
+      "None identified"
+    ],
+    [
+      "SCN-002",
+      "Login controls present",
+      "rule",
+      "REQ-003",
+      "Not supplied",
+      "SRC-002 P05",
+      "Registered customer",
+      "Customer on login page",
+      "Inspect login controls",
+      "Email Address, Password and Login controls are visible.",
+      "DATA-001",
+      "Designed",
+      "None identified"
+    ],
+    [
+      "SCN-003",
+      "Successful customer login and identity",
+      "positive",
+      "REQ-001; REQ-010",
+      "AC-001; AC-009",
+      "SRC-002 P11; P19",
+      "Registered customer",
+      "Registered customer on login page",
+      "Enter valid email and password and click Login",
+      "My Account destination reached and Jane Doe displayed in navigation.",
+      "DATA-001; DATA-002",
+      "Designed",
+      "GAP-001"
+    ],
+    [
+      "SCN-004",
+      "Incorrect password",
+      "negative",
+      "REQ-007",
+      "AC-002",
+      "SRC-002 P12",
+      "Registered customer",
+      "Registered customer on login page",
+      "Enter registered email and supplied incorrect password; click Login",
+      "Authentication error displayed.",
+      "DATA-001; DATA-002; DATA-003",
+      "Designed",
+      "None identified"
+    ],
+    [
+      "SCN-005",
+      "Unregistered email",
+      "negative",
+      "REQ-008",
+      "AC-003",
+      "SRC-002 P13",
+      "Registered customer",
+      "Supplied email is unregistered; customer on login page",
+      "Enter supplied unregistered email and password; click Login",
+      "Login unsuccessful and authentication error displayed.",
+      "DATA-001; DATA-002; DATA-004",
+      "Designed",
+      "GAP-001"
+    ],
+    [
+      "SCN-006",
+      "Empty email",
+      "negative; boundary",
+      "REQ-004",
+      "AC-004",
+      "SRC-002 P14",
+      "Registered customer",
+      "Customer on login page",
+      "Leave email empty; enter password; click Login",
+      "Email required validation displayed.",
+      "DATA-001; DATA-002; DATA-005",
+      "Designed",
+      "None identified"
+    ],
+    [
+      "SCN-007",
+      "Empty password",
+      "negative; boundary",
+      "REQ-005",
+      "AC-005",
+      "SRC-002 P15",
+      "Registered customer",
+      "Customer on login page",
+      "Enter registered email; leave password empty; click Login",
+      "Password required validation displayed.",
+      "DATA-001; DATA-002; DATA-005",
+      "Designed",
+      "None identified"
+    ],
+    [
+      "SCN-008",
+      "Both required fields empty",
+      "negative; edge; boundary",
+      "REQ-004; REQ-005",
+      "AC-006",
+      "SRC-002 P16",
+      "Registered customer",
+      "Customer on login page",
+      "Leave both fields empty and click Login",
+      "Email and password required validations both displayed.",
+      "DATA-001; DATA-005",
+      "Designed",
+      "None identified"
+    ],
+    [
+      "SCN-009",
+      "Invalid email format",
+      "negative; rule",
+      "REQ-009",
+      "AC-007",
+      "SRC-002 P17; P22",
+      "Registered customer",
+      "Customer on login page",
+      "Enter invalid-email and password; click Login",
+      "Email format validation displayed.",
+      "DATA-001; DATA-002; DATA-006",
+      "Designed",
+      "None identified"
+    ],
+    [
+      "SCN-010",
+      "Password masked by default",
+      "rule",
+      "REQ-006",
+      "AC-008",
+      "SRC-002 P07; P18",
+      "Registered customer",
+      "Customer on login page; no visibility toggle used",
+      "Inspect default password field; enter password",
+      "Password field uses masking before and after entry.",
+      "DATA-001; DATA-002",
+      "Designed",
+      "None identified"
+    ],
+    [
+      "SCN-011",
+      "Registration navigation",
+      "positive",
+      "REQ-011",
+      "AC-010",
+      "SRC-002 P20; P24",
+      "Registered customer",
+      "Customer on login page",
+      "Click registration link",
+      "Registration destination page reached; no registration submitted.",
+      "DATA-001",
+      "Designed",
+      "None identified"
+    ],
+    [
+      "SCN-012",
+      "Forgot password navigation",
+      "positive",
+      "REQ-012",
+      "AC-011",
+      "SRC-002 P21; P24",
+      "Registered customer",
+      "Customer on login page",
+      "Click forgot password link",
+      "Forgot password destination page reached; no recovery submitted.",
+      "DATA-001",
+      "Designed",
+      "None identified"
+    ]
+  ],
+  "Coverage": [
+    [],
+    [
+      "Coverage - User Login"
+    ],
+    [
+      "Status",
+      "Draft - awaiting review"
+    ],
+    [
+      "Scope",
+      "Approved US_003 / REQ_002 revision 02. Approval: user message \"Approved procceed\" after delivery of revision 02. All 12 atomic requirements and 11 ACs included; registration/recovery destinations only. Credentials use ignored .env variables; existing account configuration preserved. Execution data verification pending."
+    ],
+    [],
+    [
+      "Requirement ID",
+      "Criterion ID",
+      "Behavior/rule",
+      "Scenario IDs",
+      "Coverage status",
+      "Rationale",
+      "Related gap IDs"
+    ],
+    [
+      "REQ-001",
+      "AC-001",
+      "Validate supplied email/password credentials and redirect a successfully authenticated registered customer to My Account.",
+      "SCN-003",
+      "Covered",
+      "Source-defined behavior designed; execution not yet performed. Empty values are the only specified boundary. No unspecified limits or extra email grammar cases inferred.",
+      "GAP-001"
+    ],
+    [
+      "REQ-002",
+      "Not supplied",
+      "Clicking Sign in opens the login page.",
+      "SCN-001",
+      "Covered",
+      "Source-defined behavior designed; execution not yet performed. Empty values are the only specified boundary. No unspecified limits or extra email grammar cases inferred.",
+      "None identified"
+    ],
+    [
+      "REQ-003",
+      "Not supplied",
+      "Provide Email Address, Password and Login controls on the login page.",
+      "SCN-002",
+      "Covered",
+      "Source-defined behavior designed; execution not yet performed. Empty values are the only specified boundary. No unspecified limits or extra email grammar cases inferred.",
+      "None identified"
+    ],
+    [
+      "REQ-004",
+      "AC-004",
+      "Require Email Address and display required validation when it is empty.",
+      "SCN-006",
+      "Covered",
+      "Source-defined behavior designed; execution not yet performed. Empty values are the only specified boundary. No unspecified limits or extra email grammar cases inferred.",
+      "None identified"
+    ],
+    [
+      "REQ-004",
+      "AC-006",
+      "Require Email Address and display required validation when it is empty.",
+      "SCN-008",
+      "Covered",
+      "Source-defined behavior designed; execution not yet performed. Empty values are the only specified boundary. No unspecified limits or extra email grammar cases inferred.",
+      "None identified"
+    ],
+    [
+      "REQ-005",
+      "AC-005",
+      "Require Password and display required validation when it is empty.",
+      "SCN-007",
+      "Covered",
+      "Source-defined behavior designed; execution not yet performed. Empty values are the only specified boundary. No unspecified limits or extra email grammar cases inferred.",
+      "None identified"
+    ],
+    [
+      "REQ-005",
+      "AC-006",
+      "Require Password and display required validation when it is empty.",
+      "SCN-008",
+      "Covered",
+      "Source-defined behavior designed; execution not yet performed. Empty values are the only specified boundary. No unspecified limits or extra email grammar cases inferred.",
+      "None identified"
+    ],
+    [
+      "REQ-006",
+      "AC-008",
+      "Mask password characters by default, including when a password is entered.",
+      "SCN-010",
+      "Covered",
+      "Source-defined behavior designed; execution not yet performed. Empty values are the only specified boundary. No unspecified limits or extra email grammar cases inferred.",
+      "None identified"
+    ],
+    [
+      "REQ-007",
+      "AC-002",
+      "Validate an incorrect password and display an authentication error.",
+      "SCN-004",
+      "Covered",
+      "Source-defined behavior designed; execution not yet performed. Empty values are the only specified boundary. No unspecified limits or extra email grammar cases inferred.",
+      "None identified"
+    ],
+    [
+      "REQ-008",
+      "AC-003",
+      "Reject login with an unregistered email and display an error.",
+      "SCN-005",
+      "Covered",
+      "Source-defined behavior designed; execution not yet performed. Empty values are the only specified boundary. No unspecified limits or extra email grammar cases inferred.",
+      "GAP-001"
+    ],
+    [
+      "REQ-009",
+      "AC-007",
+      "Display email format validation for an invalid email format.",
+      "SCN-009",
+      "Covered",
+      "Source-defined behavior designed; execution not yet performed. Empty values are the only specified boundary. No unspecified limits or extra email grammar cases inferred.",
+      "None identified"
+    ],
+    [
+      "REQ-010",
+      "AC-009",
+      "Display the authenticated user name in the navigation menu following successful login.",
+      "SCN-003",
+      "Covered",
+      "Source-defined behavior designed; execution not yet performed. Empty values are the only specified boundary. No unspecified limits or extra email grammar cases inferred.",
+      "GAP-001"
+    ],
+    [
+      "REQ-011",
+      "AC-010",
+      "Registration link navigates from login to the registration page.",
+      "SCN-011",
+      "Covered",
+      "Source-defined behavior designed; execution not yet performed. Empty values are the only specified boundary. No unspecified limits or extra email grammar cases inferred.",
+      "None identified"
+    ],
+    [
+      "REQ-012",
+      "AC-011",
+      "Forgot password link navigates from login to the forgot password page.",
+      "SCN-012",
+      "Covered",
+      "Source-defined behavior designed; execution not yet performed. Empty values are the only specified boundary. No unspecified limits or extra email grammar cases inferred.",
+      "None identified"
+    ]
+  ],
+  "Test Data": [
+    [],
+    [
+      "Test Data - User Login"
+    ],
+    [
+      "Status",
+      "Draft - awaiting review"
+    ],
+    [
+      "Scope",
+      "Approved US_003 / REQ_002 revision 02. Approval: user message \"Approved procceed\" after delivery of revision 02. All 12 atomic requirements and 11 ACs included; registration/recovery destinations only. Credentials use ignored .env variables; existing account configuration preserved. Execution data verification pending."
+    ],
+    [],
+    [
+      "Data ID",
+      "Scenario IDs",
+      "Field/entity",
+      "Valid or invalid class",
+      "Source-supported constraints/boundaries",
+      "Illustrative values",
+      "Provenance",
+      "Setup/reset needs",
+      "Availability",
+      "Related gap IDs"
+    ],
+    [
+      "DATA-001",
+      "SCN-001; SCN-002; SCN-003; SCN-004; SCN-005; SCN-006; SCN-007; SCN-008; SCN-009; SCN-010; SCN-011; SCN-012",
+      "Application URLs",
+      "valid",
+      "Supplied HTTPS application and login URL",
+      "https://practicesoftwaretesting.com/ and /auth/login",
+      "SRC-002 P01/P22",
+      "No state setup; fresh browser context each scenario",
+      "Confirmed",
+      "None identified"
+    ],
+    [
+      "DATA-002",
+      "SCN-003; SCN-004; SCN-005; SCN-006; SCN-007; SCN-009; SCN-010",
+      "Customer account/password/name",
+      "valid",
+      "Registered customer; supplied expected name Jane Doe",
+      "TOOLSHOP_LOGIN_EMAIL; TOOLSHOP_LOGIN_PASSWORD; TOOLSHOP_CUSTOMER_NAME",
+      "SRC-002 P22",
+      "Use ignored .env without replacing existing variables; verify through authorized login",
+      "Required - unavailable",
+      "GAP-001"
+    ],
+    [
+      "DATA-003",
+      "SCN-004",
+      "Incorrect password",
+      "invalid",
+      "Supplied incorrect password for registered email",
+      "TOOLSHOP_INVALID_PASSWORD",
+      "SRC-002 P22",
+      "Use ignored .env; no password/account changes",
+      "Required - unavailable",
+      "None identified"
+    ],
+    [
+      "DATA-004",
+      "SCN-005",
+      "Unregistered email",
+      "invalid",
+      "Supplied email must remain unregistered",
+      "unregistered@example.com",
+      "SRC-002 P22",
+      "No creation/reset; observe failed login",
+      "Required - unavailable",
+      "GAP-001"
+    ],
+    [
+      "DATA-005",
+      "SCN-006; SCN-007; SCN-008",
+      "Empty required fields",
+      "invalid boundary",
+      "Empty string for email, password or both",
+      "Empty string",
+      "SRC-002 P14-P16",
+      "Fresh browser context",
+      "Confirmed",
+      "None identified"
+    ],
+    [
+      "DATA-006",
+      "SCN-009",
+      "Malformed email",
+      "invalid",
+      "Supplied malformed email example",
+      "invalid-email",
+      "SRC-002 P17/P22",
+      "Fresh browser context",
+      "Confirmed",
+      "None identified"
+    ]
+  ],
+  "Gaps": [
+    [],
+    [
+      "Gaps - User Login"
+    ],
+    [
+      "Status",
+      "Draft - awaiting review"
+    ],
+    [
+      "Scope",
+      "Approved US_003 / REQ_002 revision 02. Approval: user message \"Approved procceed\" after delivery of revision 02. All 12 atomic requirements and 11 ACs included; registration/recovery destinations only. Credentials use ignored .env variables; existing account configuration preserved. Execution data verification pending."
+    ],
+    [],
+    [
+      "Gap ID",
+      "Type",
+      "Requirement IDs",
+      "Scenario IDs",
+      "Evidence",
+      "Impact",
+      "Question",
+      "Status",
+      "Resolution/evidence"
+    ],
+    [
+      "GAP-001",
+      "dependency",
+      "REQ-001; REQ-008; REQ-010",
+      "SCN-003; SCN-005",
+      "SRC-002 P22 supplies test data; current local LOGIN_USERNAME is a different account. No customer account/name or negative-data state verified yet.",
+      "Execution prerequisite, not a missing business oracle. Design includes full approved scope.",
+      "No business question; privately provision supplied variables and verify account identity/negative data before execution.",
+      "Open",
+      "Pending authorized execution readiness check."
+    ],
+    [
+      "GAP-002",
+      "missing rule",
+      "REQ-004; REQ-005; REQ-009",
+      "SCN-006; SCN-007; SCN-008; SCN-009",
+      "Approved analysis FND-005: exact error strings, exhaustive email grammar and nonempty length limits unspecified.",
+      "Coverage intentionally bounded to supplied semantic outcomes and examples. No unsupported boundary suite added.",
+      "No question required for approved scope.",
+      "Resolved",
+      "Approved revision permits semantic validation and empty-field boundaries; broader cases excluded."
+    ]
+  ]
+}

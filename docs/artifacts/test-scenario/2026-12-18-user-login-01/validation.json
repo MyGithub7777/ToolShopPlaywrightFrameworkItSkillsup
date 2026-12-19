@@ -1,0 +1,20 @@
+﻿{
+    "nativeExcel":  "Not performed",
+    "rendering":  "Unavailable",
+    "timestamp":  "2026-12-19 20:35:00 +05:30",
+    "cellsCompared":  391,
+    "counts":  {
+                   "scenarios":  12,
+                   "gaps":  2,
+                   "data":  6,
+                   "coverage":  14
+               },
+    "status":  "Saved workbook and Markdown comparisons passed",
+    "sheets":  [
+                   "Scenarios",
+                   "Coverage",
+                   "Test Data",
+                   "Gaps"
+               ],
+    "execution":  "Not performed"
+}

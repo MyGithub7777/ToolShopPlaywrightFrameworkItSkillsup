@@ -1,0 +1,13 @@
+{
+  "AGENTS.md": "17c5f3fef68b39af8fc1a77c2b39c52b8f39db71e3ca426d76229f6c0e38510d",
+  "docs/framework-guidelines.md": "80e0eef3cfdcce347817628d7d0a6e84de7d488244fb977794a6f9377af33dba",
+  "docs/requirement-to-execution-workflow.md": "c957ae4daee389a605ac54fbc4cd689ca6f3fe992535254d64f55a589702c0f8",
+  "src/pages/LoginPage.ts": "e727625d5645a308e865693d2b9586266fbf3ad485b9e9b72b881984bb169ced",
+  "src/steps/loginSteps.ts": "7f58427757ad547cfdf5105041c66ef9a38e8d9eb1781091fccccbe923b7e0a3",
+  "src/config/fixtures.ts": "0d1e27cdbb7e1b47a3e830550eeda1b8ed3bb1b3fcb16ad650aef9b26bf18b0b",
+  "features/login.feature": "1f867c60e0a63a134b7c6b61b56b57e70bd2833d3791a574c96f10846ee6f5cf",
+  "package.json": "e6514bd3bdc041ef5a28add23caadf36ff075e7ca0a5194c964235e1842510f7",
+  "package-lock.json": "d8e26fde4def9c40fb54af39103e73285bf5e8e93cd3fceb3abae6032329177f",
+  "playwright.config.ts": "25e86fd3d0f593faa1da785435af4a4786363a69044648f3803f65fd6c79a18b",
+  "tsconfig.json": "3fb62d52a04e4c9e960a464402f00365190bf7e31f6e050ebea74ce8334c12ab"
+}

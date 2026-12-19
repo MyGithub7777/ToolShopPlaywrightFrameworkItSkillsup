@@ -70,3 +70,27 @@ Step 5 lacks a designated business requirement by user choice. Steps 6-7 consequ
 See [agent validation record](../artifacts/orchestration/roadmap3-setup-review/agent_validation.md) for the distinction between completed contract checks and unrun agent behavior checks.
 
 **Delivery status:** Phase 1 complete. Phase 2 deferred, not passed. No remaining blocker for the authorized instruction-only scope. Resume at Roadmap 3 Step 5 when the user supplies a requirement and requests execution; confirm workbook and application readiness then, generate reviewable analysis, and obtain/reuse valid business approval before scenario design.
+
+## User Login workflow - requirement-analysis step
+
+**Date:** 18 December 2026 (Asia/Calcutta).
+
+The user designated User Login in `docs/reference/requirement_list.md`, requested the requirement-to-execution workflow, and then narrowed execution to stepwise. This supersedes the prior deferral for this run; it does not authorize inventing acceptance criteria or bypassing business approval.
+
+Applied requirement-analysis and spreadsheet guidance. Read all 49 lines of the inventory: 45 proposed features. Analyzed source `REQ_002` as stable analysis ID `REQ-001`; the remaining 44 features are outside the selected implementation scope. Separate `REQ_037` Admin Login creates a role question because the configured execution account was supplied as an admin account.
+
+Delivered [Markdown analysis](../artifacts/requirement-analysis/2026-12-18-user-login-01/requirement_analysis.md) and [Excel analysis](../artifacts/requirement-analysis/2026-12-18-user-login-01/requirement_analysis.xlsx). Counts: 1 source, 1 requirement, 0 acceptance criteria, 3 open findings. No success/failure behavior was inferred from the application or existing SauceDemo-oriented automation.
+
+The preferred spreadsheet runtime and native Excel/renderer were unavailable. Created a genuine Office Open XML workbook with installed Node/.NET tools, installed no dependencies, reopened the saved package, parsed all XML/relationship parts, verified four sheet names, frozen panes, filters on populated registers, no formulas, and all 96 populated cells against expected records/metadata. Verified every substantive shared-record field occurs in Markdown, the source snapshot hash matches, and framework/instruction baseline hashes remain unchanged. Export correction history is preserved in the [workflow state](../artifacts/orchestration/2026-12-18-user-login-01/workflow_state.md). Native Excel opening and visual layout are unverified; package validation is not a native application claim.
+
+**Status:** Analysis delivered as `Draft - clarification required`; progression blocked pending role, successful-login oracle, and failure/validation scope answers plus approved baseline. No test scenarios, BDD generation, implementation, code review, application inspection, or execution occurred. Full Roadmap 3 agent validation remains incomplete. Resume at clarification/review of this analysis, then proceed to test-scenario only when approved and requested.
+
+## User Login lifecycle completion - 2026-12-19 20:48:21 +05:30
+
+User approved requirement-analysis revision 02 with Approved procceed. Continued sequentially through test-scenario, impact, BDD, implementation, review and run-and-fix using that approved source. Created matching scenario Markdown/XLSX reports and verified four sheets/391 populated cells. All 12 scenarios cover 12 atomic requirements and 11 supplied ACs. Native Excel/rendering unavailable and not claimed.
+
+Added features/toolshop-login.feature, src/pages/ToolshopLoginPage.ts, src/steps/toolshopLoginSteps.ts and a test-scoped fixture in src/config/fixtures.ts; preserved existing other-application login automation, environment variables, dependency/script/configuration conventions. Supplied customer data resides only in dedicated variables in ignored .env. Authorized DOM evidence confirmed controls, validation markers, account/name and destinations. No external account/data modification.
+
+Observed checks: parser/typecheck/bddgen passed; full discovery 13 tests, targeted discovery 12 after quoting the PowerShell tag. Scoped review found no blocking source finding. Executed the 12-test @REQ_002 selection in headed Chromium: all 12 passed once, 0 failed/skipped/flaky/retries/reruns. Existing smoke unrun. PowerShell wrapper exited 1 because Node color-warning stderr was promoted to NativeCommandError; runner exit not captured. Fresh HTML report summary and individual saved statuses were independently reopened and verified, establishing the test outcomes despite that wrapper issue. No test-source repairs or repeated browser runs required.
+
+Full evidence: docs/artifacts/run-and-fix/2026-12-18-user-login-01/execution_report.md, current reports/html-report/index.html, exact manifests and current orchestration state. Source hashes and approved analysis unchanged; shared-artifact credential scan passed. Final user acceptance pending. This completed scoped lifecycle does not claim that all Roadmap 3 fault/recovery and standalone-agent demonstration cases were performed.

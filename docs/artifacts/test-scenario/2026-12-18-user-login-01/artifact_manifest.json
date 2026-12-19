@@ -1,0 +1,30 @@
+﻿[
+    {
+        "name":  "build.cjs",
+        "sha256":  "25160919dbf6ede87795c9f6af0b5bc61ca0785482ab8cd64a5677ffb7f219ed"
+    },
+    {
+        "name":  "expected_workbook.json",
+        "sha256":  "f0686f22100b35a91a9c0dea5b393e21ddbd512bd03a9d8dfa07c9a0827d64cc"
+    },
+    {
+        "name":  "export-verify.ps1",
+        "sha256":  "68cc8f1dab662dabf892a65c756ebe6f2338bf274aba855160afab2e422b88fd"
+    },
+    {
+        "name":  "records.json",
+        "sha256":  "400d79222eb73a331c7fb42b9852395674d96bd9fb3fa25655fc46d6c15b06fb"
+    },
+    {
+        "name":  "test_scenarios.md",
+        "sha256":  "5820df4e26ee25652166d2abf3bc221ef7db456a0e24373773075ed9da6ee8e1"
+    },
+    {
+        "name":  "test_scenarios.xlsx",
+        "sha256":  "39185feb29fc1e660383d381b3d4aad109fa0bcd54a6eb95d62b16ef303e4858"
+    },
+    {
+        "name":  "validation.json",
+        "sha256":  "d9759a3c838a11d6844ebfd144b6f0f89095eb225350e76cca950f8c089f1607"
+    }
+]
