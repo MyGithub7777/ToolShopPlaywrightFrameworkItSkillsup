@@ -62,3 +62,8 @@ For missing inputs, environment access, browsers, credentials, or data, report t
 
 The report accurately accounts for the requested scope, actual execution/reruns, supported fixes, existing reports, and unresolved blockers. Report delivery can complete with failed or blocked tests; a clean pass requires evidence. Never automatically invoke the next skill, start Phase 10, or self-approve the business outcome.
 
+
+## Reporting integration
+
+Apply the [Allure reporting contract](../../../docs/allure-reporting.md) when running, preserving failures and delivering execution evidence. Include verified Allure artifacts and distinguish reporting probes from business outcomes in execution_report.md.
+

@@ -55,3 +55,8 @@ Request missing target files or review scope rather than reviewing arbitrary wor
 
 The agreed review is documented, supported fixes are applied when authorized, affected checks are reported, and unresolved issues and risks remain visible. Review delivery is distinct from an all-tests-pass claim or user approval. Never automatically invoke the next skill or introduce orchestration.
 
+
+## Reporting integration
+
+Review reporter compatibility, lifecycle reuse and reporting evidence against the [Allure reporting contract](../../../docs/allure-reporting.md); report substantiated privacy, stale-result or attachment defects without inventing successful execution.
+

@@ -53,6 +53,8 @@ Before each handoff or resume, reopen recorded artifacts, check versions/hashes,
 
 ## Validation rules
 
+For execution/reporting evidence, apply the [Allure reporting contract](allure-reporting.md). Include current Allure result/report provenance alongside existing runner artifacts; preserve failing attempts and keep reporting-only probes separate from business scenario outcomes.
+
 For paired reports, follow the requirement-analysis and test-scenario output contracts. Generate real XLSX with available tools, reopen saved workbooks, verify sheets/counts/IDs/statuses/references/substantive records against Markdown, and keep formula-like source text literal. Review layout when available and disclose limitations. Do not silently install tooling, substitute renamed CSV, or treat a failed workbook export as a successful handoff.
 
 Validate evidence meaning as well as reference existence. Every in-scope requirement appears in coverage even with no scenario. Missing rules/oracles remain gaps; do not add customary negative/boundary behavior merely to fill categories. Verify semantic reuse against actual code and fixture/data lifecycle.

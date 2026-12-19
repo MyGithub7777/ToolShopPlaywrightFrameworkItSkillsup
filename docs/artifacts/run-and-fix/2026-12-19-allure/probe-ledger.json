@@ -1,0 +1,7 @@
+{
+  "start": "2026-12-19T15:38:48.532Z",
+  "end": "2026-12-19T15:38:57.804Z",
+  "command": "playwright test --config reports/allure-validation/probe.config.ts",
+  "exitCode": 1,
+  "signal": null
+}

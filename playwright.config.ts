@@ -17,6 +17,7 @@ export default defineConfig({
   reporter: [
     ['list'],
     ['html', { outputFolder: 'reports/html-report', open: 'never' }],
+    ['allure-playwright', { resultsDir: 'allure-results', detail: false }],
   ],
   use: {
     baseURL: process.env.BASE_URL,

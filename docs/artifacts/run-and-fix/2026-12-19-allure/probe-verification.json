@@ -1,0 +1,62 @@
+{
+  "validation": "Passed",
+  "purpose": "Isolated intentional failure; excluded from business totals",
+  "status": "failed",
+  "steps": [
+    {
+      "name": "Given a synthetic reporting page",
+      "status": "passed"
+    },
+    {
+      "name": "Then an intentional mismatch verifies error capture",
+      "status": "failed"
+    },
+    {
+      "name": "screenshot"
+    },
+    {
+      "name": "video"
+    },
+    {
+      "name": "error-context"
+    },
+    {
+      "name": "trace"
+    }
+  ],
+  "tags": [
+    {
+      "name": "tag",
+      "value": "allure-validation"
+    }
+  ],
+  "durationMs": 2358,
+  "errorCaptured": true,
+  "screenshot": {
+    "path": "reports\\allure-validation\\allure-results\\6d876100-7465-4058-b69e-bb2da17d48c5-attachment.png",
+    "bytes": 10340,
+    "signatureVerified": true
+  },
+  "attachments": [
+    {
+      "name": "screenshot",
+      "type": "image/png",
+      "exists": true
+    },
+    {
+      "name": "video",
+      "type": "video/webm",
+      "exists": true
+    },
+    {
+      "name": "error-context",
+      "type": "text/markdown",
+      "exists": true
+    },
+    {
+      "name": "trace",
+      "type": "application/vnd.allure.playwright-trace",
+      "exists": true
+    }
+  ]
+}

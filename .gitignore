@@ -12,6 +12,8 @@ node_modules/
 .env.example
 .features-gen/
 reports/
+allure-results/
+allure-report/
 screenshots/
 
 # Local npm cache used while diagnosing installation access

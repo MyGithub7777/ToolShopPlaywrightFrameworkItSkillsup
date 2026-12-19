@@ -1,0 +1,137 @@
+﻿[
+    {
+        "path":  ".agents/skills/bdd-generation/SKILL.md",
+        "sha256":  "d1b83044b7092f35ad5336a28c38246d111dcc56e63137f6df982bc790a0a0b4",
+        "bytes":  6350
+    },
+    {
+        "path":  ".agents/skills/code-implementation/SKILL.md",
+        "sha256":  "87806686e74f2c2d97d15d45f9a36382f8e6148b14f11433bb6c9192651de48d",
+        "bytes":  6421
+    },
+    {
+        "path":  ".agents/skills/code-review/SKILL.md",
+        "sha256":  "8a4b4e20c96dcd4ef96c13505e491de0c85618a7e47100b7fb1920204e85286e",
+        "bytes":  6086
+    },
+    {
+        "path":  ".agents/skills/framework-impact-analysis/SKILL.md",
+        "sha256":  "aa7365fd2d4579154e609c833f4bab7cbbf86f8d99b08171cbd34eb9d7e76d86",
+        "bytes":  6241
+    },
+    {
+        "path":  ".agents/skills/run-and-fix/SKILL.md",
+        "sha256":  "32de8d72eea21bc0808daf6e1a68c200c8a56005a99051a5914f86e3fc8d7f09",
+        "bytes":  7381
+    },
+    {
+        "path":  ".gitignore",
+        "sha256":  "4231fea24693da7e04f3918f3b16a366f01f7cfe69495ed0e7f37fd7ef45260f",
+        "bytes":  353
+    },
+    {
+        "path":  "AGENTS.md",
+        "sha256":  "740fcd084919c5a747087731ce655f4227247be02914821502848467fb30d95f",
+        "bytes":  4394
+    },
+    {
+        "path":  "docs/allure-reporting.md",
+        "sha256":  "15035a06535253d79b3e8f0a2fdb3089e1258d0547e9e200e545e52a9c466a5a",
+        "bytes":  7127
+    },
+    {
+        "path":  "docs/artifacts/code-implementation/2026-12-19-allure/code_implementation.md",
+        "sha256":  "c645b26aa6de977bfe1c3374d11ff774b0977d3a63059d1438d0bdf37e70c762",
+        "bytes":  2409
+    },
+    {
+        "path":  "docs/artifacts/code-review/2026-12-19-allure/code_review.md",
+        "sha256":  "bd5e3098e0a88986082ff39f1b81d613be4af31029553dc75ae05dfe4688a0f9",
+        "bytes":  2313
+    },
+    {
+        "path":  "docs/artifacts/framework-impact-analysis/2026-12-19-allure/framework_impact_analysis.md",
+        "sha256":  "412a494f9d973951abb26959e5c6c95ae63025e2c274124c542529f57dc55bda",
+        "bytes":  4448
+    },
+    {
+        "path":  "docs/artifacts/run-and-fix/2026-12-19-allure/business-ledger.json",
+        "sha256":  "fad206476ecc84761c6454bc717e6397e87131f624ff1b8611b8d9d7dd6387e8",
+        "bytes":  142
+    },
+    {
+        "path":  "docs/artifacts/run-and-fix/2026-12-19-allure/business-verification.json",
+        "sha256":  "03030a994caacdba431d14a83ebbb0fc986a7061d4b35049f1512a79bfb1d3f8",
+        "bytes":  8981
+    },
+    {
+        "path":  "docs/artifacts/run-and-fix/2026-12-19-allure/execution_report.md",
+        "sha256":  "4047f3c6a5f200dd5f1d267849b79c648919e8f8d8e685078c659dc65a00707c",
+        "bytes":  7288
+    },
+    {
+        "path":  "docs/artifacts/run-and-fix/2026-12-19-allure/probe-ledger.json",
+        "sha256":  "c2650bab5c7535f19f6cca962eb0fa6092b958b18c81d10cb0ba896a5219ff81",
+        "bytes":  196
+    },
+    {
+        "path":  "docs/artifacts/run-and-fix/2026-12-19-allure/probe-verification.json",
+        "sha256":  "70d8ab12041846bc55cd02a67f29f92edaf37d404f96a16bf39c37d6cee825c4",
+        "bytes":  1214
+    },
+    {
+        "path":  "docs/framework-guidelines.md",
+        "sha256":  "b69ce135ebb9a6ecc02b81cf2953d7311dd0f6a89949c121d86901df0cd373b9",
+        "bytes":  7994
+    },
+    {
+        "path":  "docs/requirement-to-execution-workflow.md",
+        "sha256":  "b68dc5b1d4c4637acddb26f217de48f2bf8cc91e32a04fc3340a2c48fb4bb81f",
+        "bytes":  11906
+    },
+    {
+        "path":  "package.json",
+        "sha256":  "cfff91bbdccac138ba0d7a53a6d2dc8c58973e1d1b9baef34c102d7a644b94c6",
+        "bytes":  1108
+    },
+    {
+        "path":  "playwright.config.ts",
+        "sha256":  "958d4a2c7fd3251949136b829c154965452da90a4a8a8c7c5ed5162663069275",
+        "bytes":  821
+    },
+    {
+        "path":  "README.md",
+        "sha256":  "0302f059796a9b3cddeeb05e18349a6019305a9c1723c2e9e229b96322c4be27",
+        "bytes":  771
+    },
+    {
+        "path":  "scripts/clean-allure.cjs",
+        "sha256":  "cb6bd69ea531726476544556d21446c3385f703d48a59176f245e102dd22f750",
+        "bytes":  1070
+    },
+    {
+        "path":  "scripts/clean-allure.test.cjs",
+        "sha256":  "a2c49ff83f2348fe1bc7001fc7d246999a33363fb4149cd43f16cc5bedf78858",
+        "bytes":  1390
+    },
+    {
+        "path":  "allure-report/widgets/summary.json",
+        "sha256":  "268df2912452c60a519aac5d4f24e0eb6202ad621779e5416a09af49d9cf0756",
+        "bytes":  254
+    },
+    {
+        "path":  "allure-report/index.html",
+        "sha256":  "b783160f624a4b13e6b38c427efb6bdc299ba689490c6b8805dc92d42ded5b96",
+        "bytes":  1469
+    },
+    {
+        "path":  "reports/allure-validation/probe-verification.json",
+        "sha256":  "70d8ab12041846bc55cd02a67f29f92edaf37d404f96a16bf39c37d6cee825c4",
+        "bytes":  1214
+    },
+    {
+        "path":  "reports/allure-validation/allure-report/widgets/summary.json",
+        "sha256":  "22517b812c8da5985aeeae5515a7f41dc9c5b85efa4632cd39109a4578b6370e",
+        "bytes":  250
+    }
+]

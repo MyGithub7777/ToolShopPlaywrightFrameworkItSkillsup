@@ -62,3 +62,8 @@ Ask for missing scenarios, workspace access, or critical business/application ev
 
 The report accounts for every in-scope scenario, substantiates reuse, identifies all proposed file/data/configuration changes and dependencies, and states validation plans and unresolved blockers. Distinguish plan readiness from implemented or tested code. Never automatically invoke the next skill or implement orchestration.
 
+
+## Reporting integration
+
+Assess reporter, artifact lifecycle and dependency compatibility using the [Allure reporting contract](../../../docs/allure-reporting.md); include reporting impacts and required evidence in the change matrix.
+
