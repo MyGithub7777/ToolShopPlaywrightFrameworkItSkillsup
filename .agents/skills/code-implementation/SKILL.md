@@ -56,3 +56,8 @@ Stop affected work for inaccessible application evidence, missing credentials/da
 
 Agreed code and the implementation report are delivered with traceable behavior, appropriate validation, and clearly separated unexecuted scope. If runtime evidence is missing, report implementation delivery and the execution blocker separately. Never automatically invoke the next skill, self-approve the work, or introduce orchestration.
 
+
+## Reporting integration
+
+For reporter or lifecycle changes, reuse the active runner and follow the [Allure reporting contract](../../../docs/allure-reporting.md). Include actual reporting validation or specific limitations in code_implementation.md.
+

@@ -24,6 +24,8 @@ For an explicitly requested full lifecycle, one Codex agent coordinates these se
 
 ## Framework protection
 
+Follow the [Allure reporting contract](docs/allure-reporting.md) for reporter/lifecycle changes, attachment privacy, result cleanup and execution evidence. Preserve the active Playwright BDD runner and validate reporting through its existing lifecycle.
+
 - Preserve unrelated work, existing scenarios, configured environments, and dependency/script conventions. Inspect semantic reuse before introducing page objects, methods, steps, fixtures, or helpers.
 - Keep page actions/locators in page objects, assertions in steps, and page-object construction in test-scoped fixtures. Use the fixture-exported BDD functions; preserve scenario isolation.
 - Never hand-edit generated tests. Regenerate with existing tooling, verify bindings/discovery, and run checks appropriate to actual changes.

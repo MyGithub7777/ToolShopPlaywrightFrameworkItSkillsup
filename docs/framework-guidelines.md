@@ -8,9 +8,9 @@ Use these conventions when changing this repository's Playwright BDD automation.
 
 | Path | Responsibility |
 |---|---|
-| `features/**/*.feature` | Authored business-readable Gherkin. Existing `features/login.feature` has one valid-login scenario tagged `@smoke`. |
-| `src/pages/` | Page locators and browser actions; currently `LoginPage.ts`. |
-| `src/steps/` | Step bindings, scenario orchestration, and assertions; currently `loginSteps.ts`. |
+| `features/**/*.feature` | Authored business-readable Gherkin; active customer-login coverage is `features/toolshop-login.feature`. |
+| `src/pages/` | Page locators and browser actions; `ToolshopLoginPage.ts` provides current Toolshop coverage; legacy `LoginPage.ts` remains available. |
+| `src/steps/` | Step bindings, scenario orchestration, and assertions; active Toolshop bindings are in `toolshopLoginSteps.ts`. |
 | `src/config/fixtures.ts` | Typed test-scoped page-object fixtures and BDD exports. |
 | `playwright.config.ts` | Feature/step discovery, browser, environment navigation, timeouts, and reporting. |
 | `tsconfig.json` | Strict TypeScript checks with no JavaScript emission. |
@@ -56,16 +56,9 @@ Current `.gitignore` includes `.env.example` and `package-lock.json`, differing 
 
 ## Commands and verification
 
-Run commands from the repository root using installed dependencies. On Windows, use `npm.cmd` or `npx.cmd` if shell policy requires it.
+The [Allure reporting contract](allure-reporting.md) owns reporter configuration, reporting commands, attachment lifecycle, cleanup and reporting-specific verification. Consult it when changing execution or collecting evidence; do not duplicate those procedures here.
 
-| Command | Purpose |
-|---|---|
-| `npm run typecheck` | Check authored source/configuration without emitting JavaScript. |
-| `npm run bddgen` | Generate tests and check step bindings. |
-| `npx playwright test --list` | Confirm intended discovered scenario/project inventory. |
-| `npm test` | Generate BDD tests and execute the configured suite. |
-| `npm run test:smoke` | Generate and execute the smoke selection. |
-| `npm run report` | View the HTML report in `reports/html-report/`. |
+Execution, generation, discovery and report commands are maintained in the reporting contract linked above; `package.json` remains the executable source of truth.
 
 Derive filters from installed CLI support and actual discovered names/paths/tags. Zero or mismatched discovery blocks execution. Parse authored Gherkin separately when new steps intentionally await implementation; document those definitions instead of confusing missing bindings with parse errors.
 

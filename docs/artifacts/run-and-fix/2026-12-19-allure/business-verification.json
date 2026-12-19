@@ -1,0 +1,369 @@
+{
+  "status": "Passed",
+  "counts": {
+    "total": 12,
+    "passed": 12,
+    "failed": 0,
+    "skipped": 0
+  },
+  "privateInputsAbsent": true,
+  "scenarios": [
+    {
+      "scenario": "SCN-001",
+      "name": "Open login from Sign in",
+      "status": "passed",
+      "start": 1797694809331,
+      "stop": 1797694814155,
+      "durationMs": 4824,
+      "tags": [
+        "REQ_002",
+        "US_003",
+        "SCN-001",
+        "REQ-002"
+      ],
+      "steps": [
+        {
+          "name": "Given the customer is on the Toolshop home page",
+          "status": "passed"
+        },
+        {
+          "name": "When the customer follows Toolshop Sign in",
+          "status": "passed"
+        },
+        {
+          "name": "Then the Toolshop login controls are displayed",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "scenario": "SCN-002",
+      "name": "Login controls present",
+      "status": "passed",
+      "start": 1797694815284,
+      "stop": 1797694818155,
+      "durationMs": 2871,
+      "tags": [
+        "REQ_002",
+        "US_003",
+        "SCN-002",
+        "REQ-003"
+      ],
+      "steps": [
+        {
+          "name": "Given the customer is on the Toolshop login page",
+          "status": "passed"
+        },
+        {
+          "name": "Then the Toolshop login controls are displayed",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "scenario": "SCN-003",
+      "name": "Successful customer login and identity",
+      "status": "passed",
+      "start": 1797694818191,
+      "stop": 1797694823065,
+      "durationMs": 4874,
+      "tags": [
+        "REQ_002",
+        "US_003",
+        "SCN-003",
+        "REQ-001",
+        "REQ-010",
+        "AC-001",
+        "AC-009"
+      ],
+      "steps": [
+        {
+          "name": "Given the customer is on the Toolshop login page",
+          "status": "passed"
+        },
+        {
+          "name": "When the customer submits the Toolshop login case \"valid\"",
+          "status": "passed"
+        },
+        {
+          "name": "Then the customer reaches Toolshop My Account with their navigation name",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "scenario": "SCN-004",
+      "name": "Incorrect password",
+      "status": "passed",
+      "start": 1797694823101,
+      "stop": 1797694826413,
+      "durationMs": 3312,
+      "tags": [
+        "REQ_002",
+        "US_003",
+        "SCN-004",
+        "REQ-007",
+        "AC-002"
+      ],
+      "steps": [
+        {
+          "name": "Given the customer is on the Toolshop login page",
+          "status": "passed"
+        },
+        {
+          "name": "When the customer submits the Toolshop login case \"incorrect password\"",
+          "status": "passed"
+        },
+        {
+          "name": "Then a Toolshop authentication error is displayed",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "scenario": "SCN-005",
+      "name": "Unregistered email",
+      "status": "passed",
+      "start": 1797694826492,
+      "stop": 1797694829783,
+      "durationMs": 3291,
+      "tags": [
+        "REQ_002",
+        "US_003",
+        "SCN-005",
+        "REQ-008",
+        "AC-003"
+      ],
+      "steps": [
+        {
+          "name": "Given the customer is on the Toolshop login page",
+          "status": "passed"
+        },
+        {
+          "name": "When the customer submits the Toolshop login case \"unregistered email\"",
+          "status": "passed"
+        },
+        {
+          "name": "Then a Toolshop authentication error is displayed",
+          "status": "passed"
+        },
+        {
+          "name": "And the customer remains on the Toolshop login page",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "scenario": "SCN-006",
+      "name": "Empty email",
+      "status": "passed",
+      "start": 1797694829805,
+      "stop": 1797694832244,
+      "durationMs": 2439,
+      "tags": [
+        "REQ_002",
+        "US_003",
+        "SCN-006",
+        "REQ-004",
+        "AC-004"
+      ],
+      "steps": [
+        {
+          "name": "Given the customer is on the Toolshop login page",
+          "status": "passed"
+        },
+        {
+          "name": "When the customer submits the Toolshop login case \"empty email\"",
+          "status": "passed"
+        },
+        {
+          "name": "Then the Toolshop email required validation is displayed",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "scenario": "SCN-007",
+      "name": "Empty password",
+      "status": "passed",
+      "start": 1797694832266,
+      "stop": 1797694834998,
+      "durationMs": 2732,
+      "tags": [
+        "REQ_002",
+        "US_003",
+        "SCN-007",
+        "REQ-005",
+        "AC-005"
+      ],
+      "steps": [
+        {
+          "name": "Given the customer is on the Toolshop login page",
+          "status": "passed"
+        },
+        {
+          "name": "When the customer submits the Toolshop login case \"empty password\"",
+          "status": "passed"
+        },
+        {
+          "name": "Then the Toolshop password required validation is displayed",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "scenario": "SCN-008",
+      "name": "Both required fields empty",
+      "status": "passed",
+      "start": 1797694835011,
+      "stop": 1797694838567,
+      "durationMs": 3556,
+      "tags": [
+        "REQ_002",
+        "US_003",
+        "SCN-008",
+        "REQ-004",
+        "REQ-005",
+        "AC-006"
+      ],
+      "steps": [
+        {
+          "name": "Given the customer is on the Toolshop login page",
+          "status": "passed"
+        },
+        {
+          "name": "When the customer submits the Toolshop login case \"both empty\"",
+          "status": "passed"
+        },
+        {
+          "name": "Then the Toolshop email required validation is displayed",
+          "status": "passed"
+        },
+        {
+          "name": "And the Toolshop password required validation is displayed",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "scenario": "SCN-009",
+      "name": "Invalid email format",
+      "status": "passed",
+      "start": 1797694838594,
+      "stop": 1797694841957,
+      "durationMs": 3363,
+      "tags": [
+        "REQ_002",
+        "US_003",
+        "SCN-009",
+        "REQ-009",
+        "AC-007"
+      ],
+      "steps": [
+        {
+          "name": "Given the customer is on the Toolshop login page",
+          "status": "passed"
+        },
+        {
+          "name": "When the customer submits the Toolshop login case \"invalid email\"",
+          "status": "passed"
+        },
+        {
+          "name": "Then the Toolshop email format validation is displayed",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "scenario": "SCN-010",
+      "name": "Password masked by default",
+      "status": "passed",
+      "start": 1797694841970,
+      "stop": 1797694844460,
+      "durationMs": 2490,
+      "tags": [
+        "REQ_002",
+        "US_003",
+        "SCN-010",
+        "REQ-006",
+        "AC-008"
+      ],
+      "steps": [
+        {
+          "name": "Given the customer is on the Toolshop login page",
+          "status": "passed"
+        },
+        {
+          "name": "Then the Toolshop password input is masked",
+          "status": "passed"
+        },
+        {
+          "name": "When the customer enters a Toolshop password",
+          "status": "passed"
+        },
+        {
+          "name": "Then the Toolshop password input is masked",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "scenario": "SCN-011",
+      "name": "Registration navigation",
+      "status": "passed",
+      "start": 1797694844473,
+      "stop": 1797694847190,
+      "durationMs": 2717,
+      "tags": [
+        "REQ_002",
+        "US_003",
+        "SCN-011",
+        "REQ-011",
+        "AC-010"
+      ],
+      "steps": [
+        {
+          "name": "Given the customer is on the Toolshop login page",
+          "status": "passed"
+        },
+        {
+          "name": "When the customer follows the Toolshop \"registration\" link",
+          "status": "passed"
+        },
+        {
+          "name": "Then the Toolshop \"registration\" destination is displayed",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "scenario": "SCN-012",
+      "name": "Forgot password navigation",
+      "status": "passed",
+      "start": 1797694847215,
+      "stop": 1797694850062,
+      "durationMs": 2847,
+      "tags": [
+        "REQ_002",
+        "US_003",
+        "SCN-012",
+        "REQ-012",
+        "AC-011"
+      ],
+      "steps": [
+        {
+          "name": "Given the customer is on the Toolshop login page",
+          "status": "passed"
+        },
+        {
+          "name": "When the customer follows the Toolshop \"forgot password\" link",
+          "status": "passed"
+        },
+        {
+          "name": "Then the Toolshop \"forgot password\" destination is displayed",
+          "status": "passed"
+        }
+      ]
+    }
+  ]
+}

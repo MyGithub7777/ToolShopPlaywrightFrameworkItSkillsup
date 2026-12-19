@@ -56,3 +56,8 @@ Request missing scenario, impact, framework, or oracle information and stop affe
 
 Feature changes and the summary are delivered with valid syntax, explicit coverage, and documented step-implementation needs. Delivery may be complete before runtime binding is complete; report the difference. Never automatically invoke the next skill or introduce orchestration.
 
+
+## Reporting integration
+
+Preserve scenario names, readable steps and traceability tags as report metadata under the [Allure reporting contract](../../../docs/allure-reporting.md); reporting labels never establish business approval.
+
