@@ -1,0 +1,144 @@
+{
+  "url": "https://practicesoftwaretesting.com/account",
+  "headings": [],
+  "nav": [
+    {
+      "test": "nav-home",
+      "tag": "A",
+      "text": "Home",
+      "href": "/"
+    },
+    {
+      "test": "nav-categories",
+      "tag": "BUTTON",
+      "text": "Categories",
+      "href": null
+    },
+    {
+      "test": "nav-hand-tools",
+      "tag": "A",
+      "text": "Hand Tools",
+      "href": "/category/hand-tools"
+    },
+    {
+      "test": "nav-power-tools",
+      "tag": "A",
+      "text": "Power Tools",
+      "href": "/category/power-tools"
+    },
+    {
+      "test": "nav-other",
+      "tag": "A",
+      "text": "Other",
+      "href": "/category/other"
+    },
+    {
+      "test": "nav-special-tools",
+      "tag": "A",
+      "text": "Special Tools",
+      "href": "/category/special-tools"
+    },
+    {
+      "test": "nav-rentals",
+      "tag": "A",
+      "text": "Rentals",
+      "href": "/rentals"
+    },
+    {
+      "test": "nav-contact",
+      "tag": "A",
+      "text": "Contact",
+      "href": "/contact"
+    },
+    {
+      "test": "nav-menu",
+      "tag": "BUTTON",
+      "text": "Jane Doe",
+      "href": null
+    },
+    {
+      "test": "nav-my-account",
+      "tag": "A",
+      "text": "My account",
+      "href": "/account"
+    },
+    {
+      "test": "nav-my-favorites",
+      "tag": "A",
+      "text": "My favorites",
+      "href": "/account/favorites"
+    },
+    {
+      "test": "nav-my-profile",
+      "tag": "A",
+      "text": "My profile",
+      "href": "/account/profile"
+    },
+    {
+      "test": "nav-my-invoices",
+      "tag": "A",
+      "text": "My invoices",
+      "href": "/account/invoices"
+    },
+    {
+      "test": "nav-my-messages",
+      "tag": "A",
+      "text": "My messages",
+      "href": "/account/messages"
+    },
+    {
+      "test": "nav-sign-out",
+      "tag": "A",
+      "text": "Sign out",
+      "href": null
+    },
+    {
+      "test": "language-select",
+      "tag": "BUTTON",
+      "text": "EN",
+      "href": null
+    },
+    {
+      "test": "lang-de",
+      "tag": "A",
+      "text": "DE",
+      "href": null
+    },
+    {
+      "test": "lang-el",
+      "tag": "A",
+      "text": "EL",
+      "href": null
+    },
+    {
+      "test": "lang-en",
+      "tag": "A",
+      "text": "EN",
+      "href": null
+    },
+    {
+      "test": "lang-es",
+      "tag": "A",
+      "text": "ES",
+      "href": null
+    },
+    {
+      "test": "lang-fr",
+      "tag": "A",
+      "text": "FR",
+      "href": null
+    },
+    {
+      "test": "lang-nl",
+      "tag": "A",
+      "text": "NL",
+      "href": null
+    },
+    {
+      "test": "lang-tr",
+      "tag": "A",
+      "text": "TR",
+      "href": null
+    }
+  ]
+}

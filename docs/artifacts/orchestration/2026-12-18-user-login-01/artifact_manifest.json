@@ -1,0 +1,27 @@
+﻿[
+    {
+        "path":  "docs/artifacts/requirement-analysis/2026-12-18-user-login-01/requirement_analysis.md",
+        "sha256":  "25e191a75cde46c907f3e04db068070c848f5f2055884869cda7b003cfbb32cb",
+        "bytes":  6655
+    },
+    {
+        "path":  "docs/artifacts/requirement-analysis/2026-12-18-user-login-01/requirement_analysis.xlsx",
+        "sha256":  "0fa4a3d8db4549bb82225ea7fb12226ecfcce8ab9b4c3f09fc6a7f8205992560",
+        "bytes":  6783
+    },
+    {
+        "path":  "docs/artifacts/requirement-analysis/2026-12-18-user-login-01/analysis_records.json",
+        "sha256":  "21a47082b1a813a8c09140bb95a91388a7aacf510cf5a594dad2d5c981c83815",
+        "bytes":  5886
+    },
+    {
+        "path":  "docs/artifacts/requirement-analysis/2026-12-18-user-login-01/source_snapshot.md",
+        "sha256":  "b19128c2cf1e7203eb820f5762aae7a15b9a9517d989275d9a29b38d6d001b15",
+        "bytes":  2538
+    },
+    {
+        "path":  "docs/artifacts/requirement-analysis/2026-12-18-user-login-01/validation.json",
+        "sha256":  "7bba2fde8b5a71e70b9e730ba14d1df9b20065928d96c12af4d6c7bd50df86a5",
+        "bytes":  2172
+    }
+]

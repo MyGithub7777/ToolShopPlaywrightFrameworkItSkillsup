@@ -1,0 +1,30 @@
+﻿[
+    {
+        "name":  "analysis_records.json",
+        "sha256":  "56989c14b62d2c25c9cc1c185768b642d7c62cf9d1739dc70614f593b70e4ab8"
+    },
+    {
+        "name":  "build.cjs",
+        "sha256":  "18f6481b0580a9e3cc0bcd69b259a4f571c122b768ac2535ad7e1df5804c7a2c"
+    },
+    {
+        "name":  "expected_workbook.json",
+        "sha256":  "16d0dfe194c9af083469c2e2b6c008b21521dd6e420930bb1fc1830727ec05e2"
+    },
+    {
+        "name":  "requirement_analysis.md",
+        "sha256":  "437b63dc9175d0c1c4e7d708d06fcd7c12c1f754d0249c3c79b1777ba2c7fd48"
+    },
+    {
+        "name":  "requirement_analysis.xlsx",
+        "sha256":  "1d59926a8761acdf74616d42c955b173e7e536c079f7b8f5406a7178dcca04f5"
+    },
+    {
+        "name":  "story_evidence.md",
+        "sha256":  "e07132c9b0c33ed88abfcdae6ee8419c03c723d47af655ff026c170e6d34bc57"
+    },
+    {
+        "name":  "validation.json",
+        "sha256":  "5c309ac977abc367d94525e0d0967f2c0c42b40ba94f16f36ec2e23e9dbc4110"
+    }
+]

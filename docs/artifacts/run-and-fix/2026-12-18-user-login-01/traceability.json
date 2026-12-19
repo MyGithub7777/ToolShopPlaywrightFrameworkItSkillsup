@@ -1,0 +1,170 @@
+[
+  {
+    "scenario": "SCN-001",
+    "requirements": "REQ-002",
+    "criteria": "Not supplied",
+    "feature": "features/toolshop-login.feature",
+    "title": "Open login from Sign in",
+    "implementation": [
+      "src/pages/ToolshopLoginPage.ts",
+      "src/steps/toolshopLoginSteps.ts",
+      "src/config/fixtures.ts"
+    ],
+    "status": "passed",
+    "attempts": 1
+  },
+  {
+    "scenario": "SCN-002",
+    "requirements": "REQ-003",
+    "criteria": "Not supplied",
+    "feature": "features/toolshop-login.feature",
+    "title": "Login controls present",
+    "implementation": [
+      "src/pages/ToolshopLoginPage.ts",
+      "src/steps/toolshopLoginSteps.ts",
+      "src/config/fixtures.ts"
+    ],
+    "status": "passed",
+    "attempts": 1
+  },
+  {
+    "scenario": "SCN-003",
+    "requirements": "REQ-001; REQ-010",
+    "criteria": "AC-001; AC-009",
+    "feature": "features/toolshop-login.feature",
+    "title": "Successful customer login and identity",
+    "implementation": [
+      "src/pages/ToolshopLoginPage.ts",
+      "src/steps/toolshopLoginSteps.ts",
+      "src/config/fixtures.ts"
+    ],
+    "status": "passed",
+    "attempts": 1
+  },
+  {
+    "scenario": "SCN-004",
+    "requirements": "REQ-007",
+    "criteria": "AC-002",
+    "feature": "features/toolshop-login.feature",
+    "title": "Incorrect password",
+    "implementation": [
+      "src/pages/ToolshopLoginPage.ts",
+      "src/steps/toolshopLoginSteps.ts",
+      "src/config/fixtures.ts"
+    ],
+    "status": "passed",
+    "attempts": 1
+  },
+  {
+    "scenario": "SCN-005",
+    "requirements": "REQ-008",
+    "criteria": "AC-003",
+    "feature": "features/toolshop-login.feature",
+    "title": "Unregistered email",
+    "implementation": [
+      "src/pages/ToolshopLoginPage.ts",
+      "src/steps/toolshopLoginSteps.ts",
+      "src/config/fixtures.ts"
+    ],
+    "status": "passed",
+    "attempts": 1
+  },
+  {
+    "scenario": "SCN-006",
+    "requirements": "REQ-004",
+    "criteria": "AC-004",
+    "feature": "features/toolshop-login.feature",
+    "title": "Empty email",
+    "implementation": [
+      "src/pages/ToolshopLoginPage.ts",
+      "src/steps/toolshopLoginSteps.ts",
+      "src/config/fixtures.ts"
+    ],
+    "status": "passed",
+    "attempts": 1
+  },
+  {
+    "scenario": "SCN-007",
+    "requirements": "REQ-005",
+    "criteria": "AC-005",
+    "feature": "features/toolshop-login.feature",
+    "title": "Empty password",
+    "implementation": [
+      "src/pages/ToolshopLoginPage.ts",
+      "src/steps/toolshopLoginSteps.ts",
+      "src/config/fixtures.ts"
+    ],
+    "status": "passed",
+    "attempts": 1
+  },
+  {
+    "scenario": "SCN-008",
+    "requirements": "REQ-004; REQ-005",
+    "criteria": "AC-006",
+    "feature": "features/toolshop-login.feature",
+    "title": "Both required fields empty",
+    "implementation": [
+      "src/pages/ToolshopLoginPage.ts",
+      "src/steps/toolshopLoginSteps.ts",
+      "src/config/fixtures.ts"
+    ],
+    "status": "passed",
+    "attempts": 1
+  },
+  {
+    "scenario": "SCN-009",
+    "requirements": "REQ-009",
+    "criteria": "AC-007",
+    "feature": "features/toolshop-login.feature",
+    "title": "Invalid email format",
+    "implementation": [
+      "src/pages/ToolshopLoginPage.ts",
+      "src/steps/toolshopLoginSteps.ts",
+      "src/config/fixtures.ts"
+    ],
+    "status": "passed",
+    "attempts": 1
+  },
+  {
+    "scenario": "SCN-010",
+    "requirements": "REQ-006",
+    "criteria": "AC-008",
+    "feature": "features/toolshop-login.feature",
+    "title": "Password masked by default",
+    "implementation": [
+      "src/pages/ToolshopLoginPage.ts",
+      "src/steps/toolshopLoginSteps.ts",
+      "src/config/fixtures.ts"
+    ],
+    "status": "passed",
+    "attempts": 1
+  },
+  {
+    "scenario": "SCN-011",
+    "requirements": "REQ-011",
+    "criteria": "AC-010",
+    "feature": "features/toolshop-login.feature",
+    "title": "Registration navigation",
+    "implementation": [
+      "src/pages/ToolshopLoginPage.ts",
+      "src/steps/toolshopLoginSteps.ts",
+      "src/config/fixtures.ts"
+    ],
+    "status": "passed",
+    "attempts": 1
+  },
+  {
+    "scenario": "SCN-012",
+    "requirements": "REQ-012",
+    "criteria": "AC-011",
+    "feature": "features/toolshop-login.feature",
+    "title": "Forgot password navigation",
+    "implementation": [
+      "src/pages/ToolshopLoginPage.ts",
+      "src/steps/toolshopLoginSteps.ts",
+      "src/config/fixtures.ts"
+    ],
+    "status": "passed",
+    "attempts": 1
+  }
+]

@@ -1,0 +1,98 @@
+﻿[
+    {
+        "title":  "Open login from Sign in",
+        "outcome":  "expected",
+        "durationMs":  12236,
+        "attempts":  1,
+        "status":  "passed",
+        "startTime":  "2026-12-19T15:12:35.393Z"
+    },
+    {
+        "title":  "Login controls present",
+        "outcome":  "expected",
+        "durationMs":  3491,
+        "attempts":  1,
+        "status":  "passed",
+        "startTime":  "2026-12-19T15:12:50.927Z"
+    },
+    {
+        "title":  "Successful customer login and identity",
+        "outcome":  "expected",
+        "durationMs":  10346,
+        "attempts":  1,
+        "status":  "passed",
+        "startTime":  "2026-12-19T15:12:54.453Z"
+    },
+    {
+        "title":  "Incorrect password",
+        "outcome":  "expected",
+        "durationMs":  7810,
+        "attempts":  1,
+        "status":  "passed",
+        "startTime":  "2026-12-19T15:13:04.859Z"
+    },
+    {
+        "title":  "Unregistered email",
+        "outcome":  "expected",
+        "durationMs":  9165,
+        "attempts":  1,
+        "status":  "passed",
+        "startTime":  "2026-12-19T15:13:12.710Z"
+    },
+    {
+        "title":  "Empty email",
+        "outcome":  "expected",
+        "durationMs":  8452,
+        "attempts":  1,
+        "status":  "passed",
+        "startTime":  "2026-12-19T15:13:21.901Z"
+    },
+    {
+        "title":  "Empty password",
+        "outcome":  "expected",
+        "durationMs":  4353,
+        "attempts":  1,
+        "status":  "passed",
+        "startTime":  "2026-12-19T15:13:30.385Z"
+    },
+    {
+        "title":  "Both required fields empty",
+        "outcome":  "expected",
+        "durationMs":  4968,
+        "attempts":  1,
+        "status":  "passed",
+        "startTime":  "2026-12-19T15:13:34.751Z"
+    },
+    {
+        "title":  "Invalid email format",
+        "outcome":  "expected",
+        "durationMs":  6956,
+        "attempts":  1,
+        "status":  "passed",
+        "startTime":  "2026-12-19T15:13:39.742Z"
+    },
+    {
+        "title":  "Password masked by default",
+        "outcome":  "expected",
+        "durationMs":  3234,
+        "attempts":  1,
+        "status":  "passed",
+        "startTime":  "2026-12-19T15:13:46.807Z"
+    },
+    {
+        "title":  "Registration navigation",
+        "outcome":  "expected",
+        "durationMs":  6797,
+        "attempts":  1,
+        "status":  "passed",
+        "startTime":  "2026-12-19T15:13:50.128Z"
+    },
+    {
+        "title":  "Forgot password navigation",
+        "outcome":  "expected",
+        "durationMs":  3313,
+        "attempts":  1,
+        "status":  "passed",
+        "startTime":  "2026-12-19T15:13:56.996Z"
+    }
+]

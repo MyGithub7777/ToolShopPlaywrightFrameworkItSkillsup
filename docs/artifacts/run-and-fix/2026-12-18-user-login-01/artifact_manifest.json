@@ -1,0 +1,72 @@
+﻿[
+    {
+        "path":  "docs/artifacts/requirement-analysis/2026-12-18-user-login-01/revision-02/requirement_analysis.md",
+        "sha256":  "437b63dc9175d0c1c4e7d708d06fcd7c12c1f754d0249c3c79b1777ba2c7fd48",
+        "bytes":  29324
+    },
+    {
+        "path":  "docs/artifacts/requirement-analysis/2026-12-18-user-login-01/revision-02/requirement_analysis.xlsx",
+        "sha256":  "1d59926a8761acdf74616d42c955b173e7e536c079f7b8f5406a7178dcca04f5",
+        "bytes":  11749
+    },
+    {
+        "path":  "docs/artifacts/test-scenario/2026-12-18-user-login-01/test_scenarios.md",
+        "sha256":  "5820df4e26ee25652166d2abf3bc221ef7db456a0e24373773075ed9da6ee8e1",
+        "bytes":  17837
+    },
+    {
+        "path":  "docs/artifacts/test-scenario/2026-12-18-user-login-01/test_scenarios.xlsx",
+        "sha256":  "39185feb29fc1e660383d381b3d4aad109fa0bcd54a6eb95d62b16ef303e4858",
+        "bytes":  9655
+    },
+    {
+        "path":  "docs/artifacts/framework-impact-analysis/2026-12-18-user-login-01/framework_impact_analysis.md",
+        "sha256":  "1b628f6d3f3975d5fe6f165809d413bd2ffd9ab5c505f0bc72f2678daca8c7c2",
+        "bytes":  6029
+    },
+    {
+        "path":  "docs/artifacts/bdd-generation/2026-12-18-user-login-01/bdd_generation.md",
+        "sha256":  "7fb5e559412f93a309fbf54ad65216679b3b23bc1752b5c385e0d6f18fedf30c",
+        "bytes":  3489
+    },
+    {
+        "path":  "docs/artifacts/code-implementation/2026-12-18-user-login-01/code_implementation.md",
+        "sha256":  "48f910fd0a9ae32d7af4742a8ee9b814c19f7a0e5b04da4ac8a3a5fe1d7c1328",
+        "bytes":  3689
+    },
+    {
+        "path":  "docs/artifacts/code-review/2026-12-18-user-login-01/code_review.md",
+        "sha256":  "d7e77ecd2f8f39310f575f6fd27c32147fcf1953c142da9b2ba1341b1c82ff94",
+        "bytes":  3787
+    },
+    {
+        "path":  "docs/artifacts/run-and-fix/2026-12-18-user-login-01/execution_report.md",
+        "sha256":  "083ccf135f0153013724f718c87829ac21286eef2cdab10e53ed9d7365817b92",
+        "bytes":  7225
+    },
+    {
+        "path":  "reports/html-report/index.html",
+        "sha256":  "54b8bee21e04a5acbf50a19ffc0369be9168b7e89c1b6e7bc486701b3f9842ef",
+        "bytes":  529600
+    },
+    {
+        "path":  "test-results/.last-run.json",
+        "sha256":  "91d1c43004802cd49950d78eb11c8fa7d05da8ffffe219a8b13b2f561bc00903",
+        "bytes":  45
+    },
+    {
+        "path":  "docs/artifacts/run-and-fix/2026-12-18-user-login-01/scenario-outcomes.json",
+        "sha256":  "d1fa730faba0e80fada092ab9d00d3283cdfec9687a0171c981bd17b87f9f848",
+        "bytes":  2747
+    },
+    {
+        "path":  "docs/artifacts/run-and-fix/2026-12-18-user-login-01/traceability.json",
+        "sha256":  "728a78054cc88f15664edce0dff7e1583423c993112c1540f5385c8e0cb68f04",
+        "bytes":  4445
+    },
+    {
+        "path":  "docs/artifacts/run-and-fix/2026-12-18-user-login-01/execution-ledger.json",
+        "sha256":  "6a76003f37bf40bbcc64077e290d494746391dba376d780859d8199710a8920a",
+        "bytes":  716
+    }
+]

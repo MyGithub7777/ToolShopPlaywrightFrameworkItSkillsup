@@ -1,0 +1,21 @@
+﻿{
+    "discovered":  12,
+    "resultEvidence":  "Saved HTML summary and individual result records",
+    "retries":  0,
+    "workers":  1,
+    "reruns":  0,
+    "executed":  12,
+    "wrapperIssue":  "NativeCommandError caused by Node color warning after runner completion",
+    "runnerExitCode":  "Not captured",
+    "wrapperExitCode":  1,
+    "failed":  0,
+    "command":  "npx.cmd playwright test --grep \u0027@REQ_002\u0027 --project chromium --workers 1",
+    "reportDurationMs":  89374.594,
+    "flaky":  0,
+    "passed":  12,
+    "reportStart":  1797693152193,
+    "skipped":  0,
+    "invocationStart":  "2026-12-19 20:42:24 +05:30",
+    "project":  "chromium",
+    "headless":  false
+}
